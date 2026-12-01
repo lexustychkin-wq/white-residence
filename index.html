@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ru"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>3D-планировка White Residence</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f4f4f2,#15171b);--ink:light-dark(#141414,#f1f1f1);--mute:light-dark(#6b6b6b,#a3a3a3);--navy:light-dark(#1C3557,#9fb8dd);--card:light-dark(#ffffff,#22252b)}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Inter,system-ui,sans-serif;display:flex;flex-direction:column;overflow-x:clip}
+header{padding:16px 18px 6px;text-align:center}
+h1{margin:0;font-size:clamp(24px,5vw,36px);line-height:1.1;color:var(--navy);font-weight:700;text-wrap:balance}
+.sub{color:var(--mute);font-size:15px;margin-top:4px}
+.stage{position:relative;flex:1;min-height:420px}
+model-viewer{position:absolute;inset:0;width:100%;height:100%;--poster-color:transparent;background:radial-gradient(circle at 50% 45%,var(--card),var(--bg) 75%)}
+.hs{border:0;background:rgba(255,255,255,.93);color:#141414;border-radius:10px;padding:2px 7px;box-shadow:0 1px 5px rgba(0,0,0,.18);font:600 12px/1.15 Inter,sans-serif;display:flex;flex-direction:column;align-items:center;pointer-events:none;white-space:nowrap}
+.hs span{font-weight:400;color:#666;font-size:11px}
+.hs.ent{background:#1C3557;color:#fff}
+.hide .hs{display:none}
+.tools{position:absolute;left:0;right:0;bottom:12px;display:flex;gap:8px;justify-content:center;flex-wrap:wrap;padding:0 10px}
+.tools button{min-height:44px;padding:0 16px;border-radius:22px;border:1px solid light-dark(#ddd,#3a3d44);background:var(--card);color:var(--ink);font:600 15px Inter,sans-serif;box-shadow:0 2px 10px rgba(0,0,0,.08)}
+.tools button:focus-visible{outline:3px solid var(--navy);outline-offset:2px}
+.comp{position:absolute;top:10px;left:12px;width:84px;height:84px;border-radius:50%;background:rgba(255,255,255,.94);box-shadow:0 2px 10px rgba(0,0,0,.15);pointer-events:none;z-index:2}.comp svg{width:100%;height:100%;font-family:Inter,sans-serif}
+.hint{position:absolute;top:8px;left:0;right:0;text-align:center;color:var(--mute);font-size:13px;transition:opacity .6s}
+.load{position:absolute;inset:0;display:grid;place-items:center;color:var(--mute);font-size:15px}
+footer{padding:12px 18px 18px;text-align:center}
+.big{font-weight:600;font-size:17px}
+.note{color:var(--mute);font-size:13px;margin-top:2px}
+.contact{margin-top:10px;font-size:15px}
+.contact a{color:var(--navy);font-weight:600;text-decoration:none}
+</style></head><body>
+<header><h1>3-комнатная квартира, 112,5 м²</h1><div class="sub">ЖК White Residence · Таусамалы 49/1 · 3 этаж из 4</div></header>
+<div class="stage" id="stage">
+<model-viewer id="mv" src="model.glb" alt="3D-планировка квартиры" camera-controls touch-action="pan-y" camera-orbit="30deg 42deg 68%" field-of-view="28deg" min-camera-orbit="auto 0deg auto" max-camera-orbit="auto 80deg auto" interaction-prompt="none" shadow-intensity="1" shadow-softness="0.8" exposure="1.05" environment-image="neutral" auto-rotate auto-rotate-delay="4000" rotation-per-second="12deg">
+<button class="hs" slot="hotspot-0" data-position="-1.75 0.90 -0.05" data-normal="0 1 0"><b>Прихожая</b><span>20,6 м²</span></button><button class="hs" slot="hotspot-1" data-position="-1.40 0.90 -2.95" data-normal="0 1 0"><b>Санузел</b><span>5,1 м²</span></button><button class="hs" slot="hotspot-2" data-position="-0.80 0.90 -4.35" data-normal="0 1 0"><b>Спальня</b><span>13,2 м²</span></button><button class="hs" slot="hotspot-3" data-position="-0.75 0.90 -7.40" data-normal="0 1 0"><b>Лоджия</b><span>2,0 м²</span></button><button class="hs" slot="hotspot-4" data-position="2.85 0.90 -4.50" data-normal="0 1 0"><b>Спальня</b><span>15,7 м²</span></button><button class="hs" slot="hotspot-5" data-position="3.50 0.90 -2.40" data-normal="0 1 0"><b>Гардероб</b><span>3,9 м²</span></button><button class="hs" slot="hotspot-6" data-position="3.50 0.90 0.20" data-normal="0 1 0"><b>Санузел</b><span>5,6 м²</span></button><button class="hs" slot="hotspot-7" data-position="2.80 0.90 4.50" data-normal="0 1 0"><b>Кухня-столовая</b><span>20,2 м²</span></button><button class="hs" slot="hotspot-8" data-position="2.80 0.90 7.55" data-normal="0 1 0"><b>Лоджия</b><span>2,0 м²</span></button><button class="hs" slot="hotspot-9" data-position="-0.85 0.90 5.80" data-normal="0 1 0"><b>Гостиная</b><span>24,2 м²</span></button><button class="hs ent" slot="hotspot-e" data-position="-3.80 0.30 1.80" data-normal="0 1 0"><b>Вход</b></button>
+<div class="load" slot="progress-bar" id="load">Загружаем модель…</div>
+</model-viewer>
+<div class="comp" aria-label="Стороны света"><svg viewBox="-50 -50 100 100" id="needle"><polygon points="0,-34 7,0 -7,0" fill="#c62828"/><polygon points="0,34 7,0 -7,0" fill="#777"/><polygon points="34,0 0,6 0,-6" fill="#999"/><polygon points="-34,0 0,6 0,-6" fill="#999"/><circle r="5" fill="#fff" stroke="#555" stroke-width="2"/><text x="0" y="-38" text-anchor="middle" font-size="13" font-weight="700" fill="#c62828" id="tN">С</text><text x="0" y="47" text-anchor="middle" font-size="11" fill="#555" id="tS">Ю</text><text x="43" y="4" text-anchor="middle" font-size="11" fill="#555" id="tE">В</text><text x="-43" y="4" text-anchor="middle" font-size="11" fill="#555" id="tW">З</text></svg></div>
+<div class="hint" id="hint">Крутите одним пальцем, приближайте двумя</div>
+<div class="tools"><button id="b1" type="button">Исходный вид</button><button id="b2" type="button">Вид сверху</button><button id="b3" type="button">Скрыть подписи</button></div>
+</div>
+<footer><div class="big">Общая 112,5 м² · жилая 53,1 м² · потолки 3 м</div>
+<div class="note">По техпаспорту от 14.05.2026. Мебель расставлена условно, квартира в предчистовой отделке.</div>
+<div class="contact">Алексей Тычкин, риэлтор г. Алматы · <a href="tel:+77476307554">+7 747 630 7554</a></div></footer>
+<script type="module" src="https://unpkg.com/@google/model-viewer@3.5.0/dist/model-viewer.min.js"></script>
+<script>{
+const mv=document.getElementById('mv'),st=document.getElementById('stage');
+mv.addEventListener('progress',e=>{const l=document.getElementById('load');if(l)l.textContent='Загружаем модель… '+Math.round(e.detail.totalProgress*100)+'%';if(e.detail.totalProgress>=1&&l)l.remove();});
+const ND=270*Math.PI/180,nx=Math.sin(ND),nz=-Math.cos(ND),ndl=document.getElementById('needle');
+const upd=()=>{const th=mv.getCameraOrbit().theta;const up=nx*(-Math.sin(th))+nz*(-Math.cos(th));const rt=nx*Math.cos(th)+nz*(-Math.sin(th));const a=Math.atan2(rt,up)*180/Math.PI;ndl.style.transform='rotate('+a+'deg)';for(const id of ['tN','tS','tE','tW']){const t=document.getElementById(id);t.setAttribute('transform','rotate('+(-a)+' '+t.getAttribute('x')+' '+t.getAttribute('y')+')');}};
+mv.addEventListener('camera-change',e=>{upd();if(e.detail.source==='user')document.getElementById('hint').style.opacity=0;});
+mv.addEventListener('load',upd);
+document.getElementById('b1').onclick=()=>{mv.cameraOrbit='30deg 42deg 68%';mv.cameraTarget='auto auto auto';};
+document.getElementById('b2').onclick=()=>{mv.cameraOrbit='0deg 0deg 72%';mv.autoRotate=false;};
+const b3=document.getElementById('b3');b3.onclick=()=>{st.classList.toggle('hide');b3.textContent=st.classList.contains('hide')?'Показать подписи':'Скрыть подписи';};
+}</script>
+</body></html>
